@@ -1,0 +1,27 @@
+{
+  "name": "playwrightframework",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test_dev": "cross-env ENV_NAME=dev npx playwright test",
+    "test_dev_chromium_headed": "cross-env ENV_NAME=dev npx playwright test --project=chromium --headed",
+    "test_dev_ui": "cross-env ENV_NAME=dev npx playwright test --ui",
+    "test_dev_chromium_smoke": "cross-env ENV_NAME=dev npx playwright test --project=chromium --grep=@smoke",
+    "test_dev_chromium_visual": "cross-env ENV_NAME=dev npx playwright test --project=chromium --grep=@visual",
+    "test_dev_chromium_visual_update": "cross-env ENV_NAME=dev npx playwright test --project=chromium --grep=@visual --update-snapshots",
+    "test_dev_chromium_headed_last_failed": "cross-env ENV_NAME=dev npx playwright test --project=chromium --last-failed"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "@playwright/test": "^1.55.0",
+    "@types/node": "^24.5.0"
+  },
+  "dependencies": {
+    "cross-env": "^10.0.0",
+    "crypto-js": "^4.2.0",
+    "dotenv": "^17.2.2"
+  } 
+}
